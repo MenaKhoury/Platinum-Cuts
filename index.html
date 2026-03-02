@@ -1,0 +1,1261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ══════════════════════════════════════════
+       SEO — PRIMARY META
+  ══════════════════════════════════════════ -->
+  <title>Platinum Cuts Barbershop | Westmont, IL — Haircuts, Fades & Beard Trims</title>
+  <meta name="description" content="Platinum Cuts is Westmont's premier barbershop on Ogden Ave. Walk-ins welcome. Expert fades, beard trims, straight razor shaves, nose & ear wax. Serving Westmont, Downers Grove & surrounding areas. Open 7 days a week." />
+  <meta name="keywords" content="barbershop Westmont IL, barber near me, Platinum Cuts Westmont, haircut Westmont, fade haircut Downers Grove, beard trim Westmont, straight razor shave Westmont, best barber western suburbs Chicago, barber Ogden Ave Westmont" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://platinumcutswestmont.com" />
+
+  <!-- ══════════════════════════════════════════
+       SEO — OPEN GRAPH (Social Sharing)
+  ══════════════════════════════════════════ -->
+  <meta property="og:type" content="business.business" />
+  <meta property="og:title" content="Platinum Cuts Barbershop — Westmont, IL" />
+  <meta property="og:description" content="Premium haircuts, fades, beard trims & straight razor shaves. Walk-ins welcome. Open 7 days, 8AM–8:30PM." />
+  <meta property="og:url" content="https://platinumcutswestmont.com" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- ══════════════════════════════════════════
+       SEO — LOCAL BUSINESS SCHEMA
+  ══════════════════════════════════════════ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BarberShop",
+    "name": "Platinum Cuts",
+    "image": "",
+    "url": "https://platinumcutswestmont.com",
+    "telephone": "+17089492435",
+    "priceRange": "$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "131 W Ogden Ave",
+      "addressLocality": "Westmont",
+      "addressRegion": "IL",
+      "postalCode": "60559",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 41.8094981,
+      "longitude": -87.98059549999999
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "08:00",
+        "closes": "20:30"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "231"
+    },
+    "servesCuisine": "Barbershop",
+    "description": "Premium barbershop in Westmont IL offering expert haircuts, fades, beard trims, straight razor shaves, and grooming services. Walk-ins welcome."
+  }
+  </script>
+
+  <!-- ══════════════════════════════════════════
+       FONTS
+  ══════════════════════════════════════════ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ══════════════════════════════════════════
+       RESET & BASE
+    ══════════════════════════════════════════ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --black:   #0a0a0a;
+      --deep:    #111111;
+      --card:    #161616;
+      --border:  #2a2a2a;
+      --gold:    #c8a96e;
+      --gold-lt: #e0c990;
+      --white:   #f5f0e8;
+      --muted:   #888888;
+      --ff-serif: 'Cormorant Garamond', Georgia, serif;
+      --ff-sans:  'Jost', sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--black);
+      color: var(--white);
+      font-family: var(--ff-sans);
+      font-weight: 300;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+
+    /* ══════════════════════════════════════════
+       NOISE TEXTURE OVERLAY
+    ══════════════════════════════════════════ */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 9999;
+      opacity: 0.4;
+    }
+
+    /* ══════════════════════════════════════════
+       NAV
+    ══════════════════════════════════════════ */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.5rem 4rem;
+      background: rgba(10,10,10,0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(200,169,110,0.15);
+    }
+
+    .nav-logo {
+      font-family: var(--ff-serif);
+      font-size: 1.5rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover { color: var(--gold); }
+
+    .nav-cta {
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      padding: 0.6rem 1.6rem;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      transition: all 0.3s;
+    }
+
+    .nav-cta:hover {
+      background: var(--gold);
+      color: var(--black);
+    }
+
+    /* ══════════════════════════════════════════
+       HERO
+    ══════════════════════════════════════════ */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 8rem 2rem 4rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 50% 30%, rgba(200,169,110,0.07) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 40% at 20% 80%, rgba(200,169,110,0.04) 0%, transparent 60%);
+    }
+
+    .hero-lines {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(200,169,110,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(200,169,110,0.04) 1px, transparent 1px);
+      background-size: 60px 60px;
+      mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 0%, transparent 100%);
+    }
+
+    .hero-eyebrow {
+      font-size: 0.7rem;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+      opacity: 0;
+      animation: fadeUp 0.8s 0.2s forwards;
+    }
+
+    .hero-title {
+      font-family: var(--ff-serif);
+      font-size: clamp(4rem, 10vw, 9rem);
+      font-weight: 300;
+      line-height: 1;
+      letter-spacing: -0.01em;
+      color: var(--white);
+      margin-bottom: 0.3em;
+      opacity: 0;
+      animation: fadeUp 0.9s 0.35s forwards;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--gold);
+    }
+
+    .hero-subtitle {
+      font-size: 0.85rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 3rem;
+      opacity: 0;
+      animation: fadeUp 0.9s 0.5s forwards;
+    }
+
+    .hero-stars {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      justify-content: center;
+      margin-bottom: 3rem;
+      opacity: 0;
+      animation: fadeUp 0.9s 0.65s forwards;
+    }
+
+    .stars {
+      color: var(--gold);
+      font-size: 1.1rem;
+      letter-spacing: 0.1em;
+    }
+
+    .hero-rating {
+      font-size: 0.8rem;
+      color: var(--muted);
+      letter-spacing: 0.1em;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      opacity: 0;
+      animation: fadeUp 0.9s 0.8s forwards;
+    }
+
+    .btn-gold {
+      display: inline-block;
+      padding: 1rem 2.5rem;
+      background: var(--gold);
+      color: var(--black);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      transition: all 0.3s;
+    }
+
+    .btn-gold:hover {
+      background: var(--gold-lt);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      display: inline-block;
+      padding: 1rem 2.5rem;
+      border: 1px solid rgba(200,169,110,0.4);
+      color: var(--gold);
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      transition: all 0.3s;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold);
+      background: rgba(200,169,110,0.06);
+    }
+
+    .hero-divider {
+      position: absolute;
+      bottom: 0;
+      left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      opacity: 0.3;
+    }
+
+    .scroll-hint {
+      position: absolute;
+      bottom: 2.5rem;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+      opacity: 0;
+      animation: fadeUp 1s 1.2s forwards;
+    }
+
+    .scroll-hint span {
+      font-size: 0.6rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .scroll-line {
+      width: 1px;
+      height: 40px;
+      background: linear-gradient(to bottom, var(--gold), transparent);
+      animation: scrollLine 1.5s 1.5s ease-in-out infinite;
+    }
+
+    /* ══════════════════════════════════════════
+       SECTION SHARED
+    ══════════════════════════════════════════ */
+    section { padding: 7rem 2rem; }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      font-size: 0.65rem;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+
+    .section-title {
+      font-family: var(--ff-serif);
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      font-weight: 300;
+      line-height: 1.1;
+      color: var(--white);
+      margin-bottom: 1.5rem;
+    }
+
+    .section-title em { font-style: italic; color: var(--gold); }
+
+    .gold-rule {
+      width: 60px;
+      height: 1px;
+      background: var(--gold);
+      margin-bottom: 3rem;
+      opacity: 0.5;
+    }
+
+    /* ══════════════════════════════════════════
+       MARQUEE STRIP
+    ══════════════════════════════════════════ */
+    .marquee-strip {
+      background: var(--gold);
+      color: var(--black);
+      overflow: hidden;
+      padding: 0.85rem 0;
+      white-space: nowrap;
+    }
+
+    .marquee-track {
+      display: inline-flex;
+      gap: 0;
+      animation: marquee 20s linear infinite;
+    }
+
+    .marquee-item {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      padding: 0 2.5rem;
+    }
+
+    .marquee-dot {
+      opacity: 0.4;
+    }
+
+    /* ══════════════════════════════════════════
+       ABOUT / STATS
+    ══════════════════════════════════════════ */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .about-text p {
+      color: rgba(245,240,232,0.7);
+      font-size: 1rem;
+      line-height: 1.9;
+      margin-bottom: 1.5rem;
+    }
+
+    .about-text p:last-child { margin-bottom: 0; }
+
+    .about-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+    }
+
+    .stat-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 2.5rem 2rem;
+      text-align: center;
+      transition: border-color 0.3s;
+    }
+
+    .stat-box:hover { border-color: rgba(200,169,110,0.4); }
+
+    .stat-num {
+      font-family: var(--ff-serif);
+      font-size: 3.5rem;
+      font-weight: 300;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+
+    .stat-label {
+      font-size: 0.65rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* ══════════════════════════════════════════
+       SERVICES
+    ══════════════════════════════════════════ */
+    #services { background: var(--deep); }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--border);
+    }
+
+    .service-card {
+      background: var(--card);
+      padding: 2.5rem 2rem;
+      position: relative;
+      overflow: hidden;
+      transition: background 0.3s;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 2px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.4s ease;
+    }
+
+    .service-card:hover::before { transform: scaleX(1); }
+    .service-card:hover { background: #1a1a1a; }
+
+    .service-icon {
+      font-size: 1.8rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .service-name {
+      font-family: var(--ff-serif);
+      font-size: 1.4rem;
+      font-weight: 400;
+      color: var(--white);
+      margin-bottom: 0.7rem;
+    }
+
+    .service-desc {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.7;
+      margin-bottom: 1.5rem;
+    }
+
+    .service-price {
+      font-family: var(--ff-serif);
+      font-size: 1.6rem;
+      color: var(--gold);
+      font-weight: 300;
+    }
+
+    /* ══════════════════════════════════════════
+       REVIEWS
+    ══════════════════════════════════════════ */
+    .reviews-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 3rem;
+    }
+
+    .reviews-score {
+      text-align: right;
+    }
+
+    .big-score {
+      font-family: var(--ff-serif);
+      font-size: 5rem;
+      font-weight: 300;
+      color: var(--gold);
+      line-height: 1;
+    }
+
+    .score-sub {
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .review-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 2rem;
+      position: relative;
+      transition: border-color 0.3s, transform 0.3s;
+    }
+
+    .review-card:hover {
+      border-color: rgba(200,169,110,0.3);
+      transform: translateY(-3px);
+    }
+
+    .review-quote {
+      font-family: var(--ff-serif);
+      font-size: 3rem;
+      color: var(--gold);
+      opacity: 0.3;
+      line-height: 0.5;
+      margin-bottom: 1rem;
+    }
+
+    .review-text {
+      font-size: 0.88rem;
+      color: rgba(245,240,232,0.75);
+      line-height: 1.8;
+      margin-bottom: 1.5rem;
+      font-style: italic;
+    }
+
+    .review-author {
+      font-size: 0.72rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .review-stars {
+      color: var(--gold);
+      font-size: 0.7rem;
+      letter-spacing: 0.15em;
+      margin-bottom: 0.5rem;
+    }
+
+    /* ══════════════════════════════════════════
+       INFO STRIP
+    ══════════════════════════════════════════ */
+    .info-strip {
+      background: var(--card);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .info-strip .container {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      divide-x: var(--border);
+    }
+
+    .info-item {
+      padding: 3rem 2rem;
+      border-right: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .info-item:last-child { border-right: none; }
+
+    .info-icon {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      color: var(--gold);
+    }
+
+    .info-label {
+      font-size: 0.62rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.5rem;
+    }
+
+    .info-value {
+      font-family: var(--ff-serif);
+      font-size: 1.1rem;
+      color: var(--white);
+    }
+
+    /* ══════════════════════════════════════════
+       HOURS + BOOKING
+    ══════════════════════════════════════════ */
+    #book {
+      background: var(--deep);
+    }
+
+    .book-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 5rem;
+    }
+
+    .hours-list {
+      list-style: none;
+      margin-top: 1rem;
+    }
+
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.9rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: rgba(245,240,232,0.75);
+    }
+
+    .hours-list li:last-child { border-bottom: none; }
+
+    .hours-list .day { color: var(--muted); letter-spacing: 0.1em; }
+    .hours-list .time { color: var(--white); }
+    .hours-list .open { color: var(--gold); font-size: 0.7rem; letter-spacing: 0.1em; }
+
+    .location-block {
+      margin-top: 2.5rem;
+      padding: 2rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+    }
+
+    .location-block p {
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 2;
+    }
+
+    .location-block strong {
+      color: var(--white);
+      font-weight: 400;
+    }
+
+    .location-phone {
+      display: inline-block;
+      margin-top: 1rem;
+      color: var(--gold);
+      font-family: var(--ff-serif);
+      font-size: 1.4rem;
+    }
+
+    /* FORM */
+    .booking-form {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 3rem;
+    }
+
+    .form-title {
+      font-family: var(--ff-serif);
+      font-size: 1.8rem;
+      font-weight: 300;
+      color: var(--white);
+      margin-bottom: 0.5rem;
+    }
+
+    .form-sub {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-bottom: 2rem;
+      letter-spacing: 0.05em;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .form-group.full { grid-column: 1 / -1; }
+
+    label {
+      font-size: 0.65rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    input, select, textarea {
+      background: var(--deep);
+      border: 1px solid var(--border);
+      color: var(--white);
+      padding: 0.85rem 1rem;
+      font-family: var(--ff-sans);
+      font-size: 0.85rem;
+      font-weight: 300;
+      outline: none;
+      transition: border-color 0.3s;
+      width: 100%;
+    }
+
+    input::placeholder, textarea::placeholder { color: #444; }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: rgba(200,169,110,0.5);
+    }
+
+    select option { background: var(--deep); }
+
+    textarea { resize: vertical; min-height: 80px; }
+
+    .form-submit {
+      width: 100%;
+      padding: 1.1rem;
+      background: var(--gold);
+      color: var(--black);
+      border: none;
+      font-family: var(--ff-sans);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      cursor: pointer;
+      margin-top: 1rem;
+      transition: all 0.3s;
+    }
+
+    .form-submit:hover {
+      background: var(--gold-lt);
+      transform: translateY(-1px);
+    }
+
+    .form-note {
+      font-size: 0.7rem;
+      color: var(--muted);
+      text-align: center;
+      margin-top: 0.8rem;
+    }
+
+    /* ══════════════════════════════════════════
+       FOOTER
+    ══════════════════════════════════════════ */
+    footer {
+      background: var(--black);
+      border-top: 1px solid var(--border);
+      padding: 4rem 2rem 2rem;
+    }
+
+    .footer-top {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 4rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .footer-brand {
+      font-family: var(--ff-serif);
+      font-size: 2rem;
+      font-weight: 300;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+
+    .footer-tagline {
+      font-size: 0.8rem;
+      color: var(--muted);
+      line-height: 1.8;
+      max-width: 260px;
+    }
+
+    .footer-col h4 {
+      font-size: 0.65rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.2rem;
+    }
+
+    .footer-col ul {
+      list-style: none;
+    }
+
+    .footer-col ul li {
+      font-size: 0.82rem;
+      color: var(--muted);
+      padding: 0.3rem 0;
+      line-height: 1.7;
+    }
+
+    .footer-col ul li strong {
+      color: rgba(245,240,232,0.6);
+      font-weight: 400;
+    }
+
+    .footer-bottom {
+      max-width: 1100px;
+      margin: 2rem auto 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.72rem;
+      color: #444;
+    }
+
+    /* ══════════════════════════════════════════
+       ANIMATIONS
+    ══════════════════════════════════════════ */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes marquee {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-50%); }
+    }
+
+    @keyframes scrollLine {
+      0%, 100% { opacity: 0; transform: scaleY(0); transform-origin: top; }
+      50%       { opacity: 1; transform: scaleY(1); transform-origin: top; }
+    }
+
+    /* ══════════════════════════════════════════
+       RESPONSIVE
+    ══════════════════════════════════════════ */
+    @media (max-width: 900px) {
+      nav { padding: 1.2rem 2rem; }
+      .nav-links { display: none; }
+
+      .about-grid,
+      .book-grid { grid-template-columns: 1fr; gap: 3rem; }
+
+      .services-grid { grid-template-columns: 1fr 1fr; }
+
+      .reviews-grid { grid-template-columns: 1fr; }
+      .reviews-header { flex-direction: column; gap: 1.5rem; }
+      .reviews-score { text-align: left; }
+
+      .info-strip .container { grid-template-columns: 1fr 1fr; }
+      .info-item { border-bottom: 1px solid var(--border); }
+
+      .footer-top { grid-template-columns: 1fr; gap: 2.5rem; }
+      .footer-bottom { flex-direction: column; gap: 0.5rem; text-align: center; }
+
+      .form-row { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 600px) {
+      section { padding: 5rem 1.5rem; }
+      .services-grid { grid-template-columns: 1fr; }
+      .booking-form { padding: 2rem 1.5rem; }
+      .info-strip .container { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ══════════ NAV ══════════ -->
+  <nav>
+    <div class="nav-logo">Platinum Cuts</div>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#book">Hours</a></li>
+      <li><a href="#book">Contact</a></li>
+    </ul>
+    <a href="#book" class="nav-cta">Book Now</a>
+  </nav>
+
+  <!-- ══════════ HERO ══════════ -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-lines"></div>
+
+    <p class="hero-eyebrow">Westmont, Illinois · Est. on Ogden Ave</p>
+    <h1 class="hero-title">Platinum<br /><em>Cuts</em></h1>
+    <p class="hero-subtitle">Premium Barbershop · Westmont, IL</p>
+
+    <div class="hero-stars">
+      <span class="stars">★★★★★</span>
+      <span class="hero-rating">4.8 Stars · 231 Google Reviews</span>
+    </div>
+
+    <div class="hero-btns">
+      <a href="#book" class="btn-gold">Book a Cut</a>
+      <a href="tel:7089492435" class="btn-outline">Call (708) 949-2435</a>
+    </div>
+
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-divider"></div>
+  </section>
+
+  <!-- ══════════ MARQUEE ══════════ -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="marquee-item">Expert Fades <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Beard Trims <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Straight Razor Shave <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Walk-ins Welcome <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Open 7 Days <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Nose & Ear Wax <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Complimentary Water & Coffee <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Expert Fades <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Beard Trims <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Straight Razor Shave <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Walk-ins Welcome <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Open 7 Days <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Nose & Ear Wax <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Complimentary Water & Coffee <span class="marquee-dot">✦</span></span>
+    </div>
+  </div>
+
+  <!-- ══════════ ABOUT ══════════ -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="section-label">About Us</p>
+          <h2 class="section-title">A Cut Above the<br /><em>Rest</em></h2>
+          <div class="gold-rule"></div>
+          <p>Platinum Cuts is Westmont's premier barbershop, right on Ogden Ave. From the moment you walk in, you'll notice the difference — a spotless, modern space with a level of craft and care that's hard to find anywhere in the western suburbs.</p>
+          <p>Our experienced barbers specialize in precision fades, beard shaping, and classic straight razor shaves. Every visit includes complimentary water or coffee. Walk-ins are always welcome.</p>
+          <p>Serving Westmont, Downers Grove, and the surrounding communities.</p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-box">
+            <div class="stat-num">4.8</div>
+            <div class="stat-label">Star Rating</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">231</div>
+            <div class="stat-label">Google Reviews</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">7</div>
+            <div class="stat-label">Days a Week</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">$25</div>
+            <div class="stat-label">Starting Price</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ SERVICES ══════════ -->
+  <section id="services">
+    <div class="container">
+      <p class="section-label">What We Offer</p>
+      <h2 class="section-title">Our <em>Services</em></h2>
+      <div class="gold-rule"></div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">✂️</div>
+          <h3 class="service-name">Haircut</h3>
+          <p class="service-desc">Precision cuts tailored to your style. Includes neck cleanup, line-up, and finish. Complimentary water or coffee while you wait.</p>
+          <div class="service-price">$25</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🪒</div>
+          <h3 class="service-name">Beard Trim & Shape</h3>
+          <p class="service-desc">Expert beard sculpting with straight razor detailing for a clean, sharp finish that frames your face perfectly.</p>
+          <div class="service-price">Ask in shop</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💈</div>
+          <h3 class="service-name">Straight Razor Shave</h3>
+          <p class="service-desc">Traditional hot towel straight razor shave — the ultimate in grooming. Smooth, close, and deeply relaxing.</p>
+          <div class="service-price">Ask in shop</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🧖</div>
+          <h3 class="service-name">Face Mask Treatment</h3>
+          <p class="service-desc">A refreshing face mask applied after your cut for a complete, spa-quality grooming experience.</p>
+          <div class="service-price">Included</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">👃</div>
+          <h3 class="service-name">Nose & Ear Wax</h3>
+          <p class="service-desc">Quick, clean nose and ear wax removal for that polished, finished look — complimentary with every cut.</p>
+          <div class="service-price">Complimentary</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🎨</div>
+          <h3 class="service-name">Beard Hair Dye</h3>
+          <p class="service-desc">Professional beard coloring to restore or enhance your natural color. Subtle or bold — your call.</p>
+          <div class="service-price">Ask in shop</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ INFO STRIP ══════════ -->
+  <div class="info-strip">
+    <div class="container">
+      <div class="info-item">
+        <div class="info-icon">🚶</div>
+        <div class="info-label">Appointments</div>
+        <div class="info-value">Walk-ins Welcome</div>
+      </div>
+      <div class="info-item">
+        <div class="info-icon">💵</div>
+        <div class="info-label">Payment</div>
+        <div class="info-value">Cash Only</div>
+      </div>
+      <div class="info-item">
+        <div class="info-icon">🕗</div>
+        <div class="info-label">Hours</div>
+        <div class="info-value">8 AM – 8:30 PM Daily</div>
+      </div>
+      <div class="info-item">
+        <div class="info-icon">☕</div>
+        <div class="info-label">While You Wait</div>
+        <div class="info-value">Free Water & Coffee</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════ REVIEWS ══════════ -->
+  <section id="reviews">
+    <div class="container">
+      <div class="reviews-header">
+        <div>
+          <p class="section-label">What Clients Say</p>
+          <h2 class="section-title">Real <em>Reviews</em></h2>
+          <div class="gold-rule"></div>
+        </div>
+        <div class="reviews-score">
+          <div class="big-score">4.8</div>
+          <div class="stars" style="font-size:1rem; color: var(--gold); margin-top:0.3rem;">★★★★★</div>
+          <div class="score-sub" style="margin-top:0.3rem;">231 Google Reviews</div>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-quote">"</div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">Beautiful space — not going to lie, it's giving Dubai vibes! The atmosphere is clean, modern, and upscale. From the moment you walk in, you can tell this isn't just a barbershop.</p>
+          <div class="review-author">Mike M. · Google Review</div>
+        </div>
+        <div class="review-card">
+          <div class="review-quote">"</div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">Platinum Cuts is a true no-nonsense, professional barbershop. The barbers are efficient and skilled. You get in, get a great haircut, and get on with your day. Prices are very reasonable.</p>
+          <div class="review-author">Mohammad A. · Google Review</div>
+        </div>
+        <div class="review-card">
+          <div class="review-quote">"</div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">Best men's haircut in the Western suburbs. Very thorough, a bit of a pampering experience, and the prices are very reasonable. They wax your ear and nose hairs, straight razor shave — a great experience.</p>
+          <div class="review-author">Jim F. · Google Review</div>
+        </div>
+        <div class="review-card">
+          <div class="review-quote">"</div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">I've been living in this area for over 10 years, and I can honestly say I've never had a cut this good. The attention to detail, the precision, and the overall experience were next level.</p>
+          <div class="review-author">Zaid A. · Google Review</div>
+        </div>
+        <div class="review-card">
+          <div class="review-quote">"</div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">$25 gets you a water or coffee, a cut of your choice, waxed nose hair removal, and a refreshing face mask to finish. If there's no one in line, I'm usually in and out within 30 minutes.</p>
+          <div class="review-author">Francis R. · Google Review</div>
+        </div>
+        <div class="review-card">
+          <div class="review-quote">"</div>
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">These barbers are the real deal. First barber I've been to that knew how to cut a beard properly and probably overall best haircut experience I've ever had. Will be a regular.</p>
+          <div class="review-author">Ryan D. · Google Review</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ HOURS + BOOKING ══════════ -->
+  <section id="book">
+    <div class="container">
+      <div class="book-grid">
+        <!-- Hours + Location -->
+        <div>
+          <p class="section-label">Find Us</p>
+          <h2 class="section-title">Hours & <em>Location</em></h2>
+          <div class="gold-rule"></div>
+
+          <ul class="hours-list">
+            <li><span class="day">Monday</span><span><span class="time">8:00 AM – 8:30 PM</span></span></li>
+            <li><span class="day">Tuesday</span><span><span class="time">8:00 AM – 8:30 PM</span></span></li>
+            <li><span class="day">Wednesday</span><span><span class="time">8:00 AM – 8:30 PM</span></span></li>
+            <li><span class="day">Thursday</span><span><span class="time">8:00 AM – 8:30 PM</span></span></li>
+            <li><span class="day">Friday</span><span><span class="time">8:00 AM – 8:30 PM</span></span></li>
+            <li><span class="day">Saturday</span><span><span class="time">8:00 AM – 8:30 PM</span></span></li>
+            <li><span class="day">Sunday</span><span><span class="time">8:00 AM – 8:30 PM</span> <span class="open">Open</span></span></li>
+          </ul>
+
+          <div class="location-block">
+            <p><strong>Platinum Cuts</strong></p>
+            <p>131 W Ogden Ave<br />Westmont, IL 60559</p>
+            <p style="margin-top:0.8rem; font-size:0.75rem; letter-spacing:0.1em; text-transform: uppercase;">Cash Only &nbsp;·&nbsp; Walk-ins Welcome</p>
+            <a href="tel:7089492435" class="location-phone">(708) 949-2435</a>
+            <br />
+            <a href="https://maps.google.com/?q=131+W+Ogden+Ave,+Westmont,+IL+60559" target="_blank" rel="noopener" style="display:inline-block; margin-top:1rem; font-size:0.72rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--gold); border-bottom:1px solid rgba(200,169,110,0.3); padding-bottom:2px;">Get Directions →</a>
+          </div>
+        </div>
+
+        <!-- Booking Form -->
+        <div class="booking-form">
+          <h3 class="form-title">Send Us a Message</h3>
+          <p class="form-sub">We'll confirm your appointment by phone. Walk-ins always welcome.</p>
+
+          <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="John Smith" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="(708) 555-0000" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="service">Service</label>
+                <select id="service" name="service">
+                  <option value="">Select a service...</option>
+                  <option>Haircut — $25</option>
+                  <option>Beard Trim & Shape</option>
+                  <option>Haircut + Beard</option>
+                  <option>Straight Razor Shave</option>
+                  <option>Beard Hair Dye</option>
+                  <option>Other / Not Sure</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="date">Preferred Date</label>
+                <input type="date" id="date" name="date" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group full">
+                <label for="message">Additional Notes</label>
+                <textarea id="message" name="message" placeholder="Any specific style requests, questions, or notes..."></textarea>
+              </div>
+            </div>
+            <button type="submit" class="form-submit">Send Message</button>
+            <p class="form-note">Or call us directly at (708) 949-2435</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer>
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">Platinum Cuts</div>
+        <p class="footer-tagline">Westmont's premier barbershop. Expert cuts, clean space, unbeatable value — open 7 days a week on Ogden Ave.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li>Haircuts from $25</li>
+          <li>Beard Trim & Shape</li>
+          <li>Straight Razor Shave</li>
+          <li>Face Mask Treatment</li>
+          <li>Nose & Ear Wax</li>
+          <li>Beard Hair Dye</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Visit Us</h4>
+        <ul>
+          <li><strong>131 W Ogden Ave</strong></li>
+          <li>Westmont, IL 60559</li>
+          <li style="margin-top:0.8rem;"><strong>(708) 949-2435</strong></li>
+          <li style="margin-top:0.8rem;">Mon – Sun: 8:00 AM – 8:30 PM</li>
+          <li style="margin-top:0.5rem;">Cash Only · Walk-ins Welcome</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Platinum Cuts · Westmont, IL</span>
+      <span>Barbershop on Ogden Ave · Serving Westmont & Downers Grove</span>
+    </div>
+  </footer>
+
+</body>
+</html>
